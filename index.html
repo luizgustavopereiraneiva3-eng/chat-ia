@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meu IA</title>
+
+    <!-- Conexão com o CSS -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- ================= MENU LATERAL ================= -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                🤖 <span>Meu IA</span>
+            </div>
+
+            <button class="new-chat" id="newChatButton">
+                ＋ Nova conversa
+            </button>
+
+            <button class="clear-chat" id="clearChatButton">
+                🗑️ Limpar conversa
+            </button>
+
+            <button class="theme-button" id="themeButton">
+                🌙 Mudar tema
+            </button>
+
+            <div class="history">
+
+                <p>CONVERSAS</p>
+
+                <div id="historyList">
+
+                    <div class="history-item">
+                        💬 Nova conversa
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ================= CHAT ================= -->
+
+        <main class="chat">
+
+            <!-- CABEÇALHO -->
+
+            <header class="header">
+
+                <div class="header-info">
+
+                    <h1>Chat IA</h1>
+
+                    <span>
+                        Seu assistente inteligente
+                    </span>
+
+                </div>
+
+                <div class="status">
+
+                    <span class="online"></span>
+
+                    Online
+
+                </div>
+
+            </header>
+
+
+            <!-- ================= MENSAGENS ================= -->
+
+            <section
+                class="messages"
+                id="messages"
+            >
+
+                <div class="message ai">
+
+                    <div class="avatar">
+                        🤖
+                    </div>
+
+                    <div class="bubble">
+
+                        Olá! 👋
+
+                        <br><br>
+
+                        Eu sou o <strong>Meu IA</strong>.
+
+                        <br><br>
+
+                        Faça uma pergunta para começar!
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= ÁREA DE ENVIO ================= -->
+
+            <div class="input-area">
+
+                <div class="search-box">
+
+                    <input
+                        type="text"
+                        id="userInput"
+                        placeholder="Digite sua pergunta..."
+                        autocomplete="off"
+                    >
+
+                    <button
+                        id="sendButton"
+                        title="Enviar mensagem"
+                    >
+                        ➤
+                    </button>
+
+                </div>
+
+                <p class="warning">
+                    A IA pode cometer erros. Verifique informações importantes.
+                </p>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <!-- Conexão com o JavaScript -->
+    <script src="./script.js"></script>
+
+</body>
+</html>
